@@ -1,0 +1,53 @@
+:root {
+  /* Sky-blue architectural palette — light, crisp, high-contrast */
+  --hh-bg: #f6fbff;
+  --hh-surface: #ffffff;
+  --hh-sky-50: #f0f9ff;
+  --hh-sky-100: #dff1fd;
+  --hh-sky-200: #bce4fb;
+  --hh-sky-300: #7dd3fc;
+  --hh-sky-400: #38bdf8;
+  --hh-sky-500: #0ea5e9;
+  --hh-sky-600: #0284c7;
+  --hh-sky-700: #0369a1;
+  --hh-sky-800: #075985;
+  --hh-ink: #0b2540;
+  --hh-ink-soft: #2e4c68;
+  --hh-ink-muted: #52708a;
+  --hh-border: rgba(11, 37, 64, 0.12);
+  --hh-border-strong: rgba(2, 132, 199, 0.34);
+
+  /* Crisp directional gradient shades (NO glows, NO radial blur blobs) */
+  --hh-grad-page: linear-gradient(180deg, #f6fbff 0%, #eaf5fd 42%, #f8fcff 100%);
+  --hh-grad-hero: linear-gradient(135deg, #075985 0%, #0284c7 48%, #38bdf8 100%);
+  --hh-grad-sky-band: linear-gradient(125deg, #dff1fd 0%, #eef8ff 48%, #cbe9fc 100%);
+  --hh-grad-surface: linear-gradient(160deg, #ffffff 0%, #f1f9ff 100%);
+  --hh-grad-accent: linear-gradient(135deg, #0369a1 0%, #0284c7 52%, #0ea5e9 100%);
+  --hh-grad-accent-hover: linear-gradient(135deg, #075985 0%, #0369a1 55%, #0284c7 100%);
+  --hh-grad-dark-band: linear-gradient(135deg, #082038 0%, #0d3659 56%, #0369a1 100%);
+  --hh-grad-hairline: linear-gradient(90deg, #0284c7 0%, #38bdf8 55%, rgba(56, 189, 248, 0.15) 100%);
+
+  /* Architectural shadows — neutral dark slate only, never colored glows */
+  --hh-shadow-sm: 0 2px 8px rgba(11, 37, 64, 0.05);
+  --hh-shadow-md: 0 12px 28px -18px rgba(11, 37, 64, 0.22);
+  --hh-shadow-lg: 0 24px 48px -28px rgba(11, 37, 64, 0.28);
+
+  /* Crisp architectural corners — STRICTLY NO PILLS */
+  --hh-radius-none: 0px;
+  --hh-radius-xs: 2px;
+  --hh-radius-sm: 4px;
+  --hh-radius-md: 6px;
+
+  /* Typography */
+  --hh-font-display: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --hh-font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Motion */
+  --hh-ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --hh-ease-wash: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Layout */
+  --hh-container: 1280px;
+  --hh-gutter: clamp(1rem, 4vw, 2.5rem);
+  --hh-header-h: 72px;
+}

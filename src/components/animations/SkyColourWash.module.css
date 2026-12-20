@@ -1,0 +1,343 @@
+.host {
+  position: relative;
+  height: clamp(560px, 84svh, 760px);
+  width: 100%;
+  touch-action: pan-y;
+  overflow: hidden;
+  transition: color 0.8s cubic-bezier(0.76, 0, 0.24, 1);
+  user-select: none;
+  border-bottom: 1px solid rgba(11, 37, 64, 0.1);
+}
+
+.fillLayer {
+  position: absolute;
+  inset: 0;
+}
+
+.gridLines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.giantWordWrap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 44%;
+  display: grid;
+  transform: translateY(-50%);
+  justify-items: center;
+  padding: 0.24em 0;
+  font-family: var(--hh-font-display);
+  font-size: clamp(4.2rem, 17vw, 15.5rem);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  clip-path: inset(0 -50vw);
+  pointer-events: none;
+  opacity: 0.24;
+  text-transform: uppercase;
+}
+
+.giantWordLine {
+  grid-area: 1 / 1;
+  white-space: nowrap;
+}
+
+.giantChar {
+  display: inline-block;
+}
+
+.innerGrid {
+  position: relative;
+  z-index: 4;
+  height: 100%;
+  max-width: var(--hh-container);
+  margin: 0 auto;
+  padding: clamp(1.75rem, 4vw, 3.25rem) var(--hh-gutter) clamp(5.2rem, 9vh, 6.2rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.copyCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  max-width: 560px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: var(--hh-radius-xs);
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.headline {
+  font-family: var(--hh-font-display);
+  font-size: clamp(2.15rem, 4.6vw, 3.9rem);
+  line-height: 1.03;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+
+.caption {
+  margin: 0;
+  font-size: clamp(0.96rem, 1.25vw, 1.1rem);
+  line-height: 1.5;
+  opacity: 0.92;
+  max-width: 46ch;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.92;
+}
+
+.metaDivider {
+  width: 1px;
+  height: 14px;
+  background: color-mix(in srgb, currentColor 35%, transparent);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+  pointer-events: auto;
+}
+
+.cardSlot {
+  display: flex;
+  justify-content: flex-end;
+  perspective: 1200px;
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  aspect-ratio: 4 / 3;
+  transform-style: preserve-3d;
+}
+
+.photoCard {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: var(--hh-radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  box-shadow: 0 32px 64px -32px rgba(8, 32, 56, 0.55);
+  background: #0b2540;
+}
+
+.photoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photoFooter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 14px 16px;
+  background: linear-gradient(180deg, rgba(8, 32, 56, 0) 0%, rgba(8, 32, 56, 0.86) 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.82rem;
+}
+
+.bottomBar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  background: color-mix(in srgb, #082038 14%, transparent);
+  border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.bottomInner {
+  max-width: var(--hh-container);
+  margin: 0 auto;
+  padding: 14px var(--hh-gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.progressRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  font-size: 0.84rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.progressTrack {
+  position: relative;
+  height: 2px;
+  flex: 1;
+  max-width: 420px;
+  background: color-mix(in srgb, currentColor 28%, transparent);
+  overflow: hidden;
+}
+
+.progressFill {
+  position: absolute;
+  inset: 0;
+  transform-origin: left;
+  background: currentColor;
+}
+
+.slideTabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.slideTabBtn {
+  width: 28px;
+  height: 4px;
+  padding: 0;
+  border: 0;
+  background: color-mix(in srgb, currentColor 32%, transparent);
+  cursor: pointer;
+  transition: background 220ms ease, width 220ms ease;
+}
+
+.slideTabBtn[aria-current="true"] {
+  width: 44px;
+  background: currentColor;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Sharp architectural square arrow buttons — NO pills */
+.arrowBtn {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: var(--hh-radius-xs);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 36%, transparent);
+  cursor: pointer;
+  transition:
+    background-color 220ms var(--hh-ease-expo),
+    transform 160ms ease;
+}
+
+.arrowBtn:hover {
+  background: color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.arrowBtn:active {
+  transform: scale(0.95);
+}
+
+.swapGrid {
+  display: grid;
+}
+
+.swapCell {
+  grid-area: 1 / 1;
+}
+
+.swapClip {
+  display: inline-block;
+  padding: 0.08em 0;
+  clip-path: inset(0 -0.25em);
+}
+
+.swapInner {
+  display: inline-block;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 960px) {
+  .host {
+    height: auto;
+    min-height: 620px;
+  }
+
+  .innerGrid {
+    grid-template-columns: 1fr;
+    padding-top: 2rem;
+    padding-bottom: 5.5rem;
+    gap: 1.75rem;
+  }
+
+  .cardSlot {
+    justify-content: flex-start;
+  }
+
+  .cardInner {
+    max-width: 100%;
+  }
+
+  .giantWordWrap {
+    top: 72%;
+    font-size: clamp(3.4rem, 20vw, 7.5rem);
+    opacity: 0.14;
+  }
+}
+
+@media (max-width: 640px) {
+  .slideTabs {
+    display: none;
+  }
+
+  .progressTrack {
+    max-width: none;
+  }
+}

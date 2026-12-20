@@ -1,0 +1,164 @@
+.quickFilterBand {
+  background: #ffffff;
+  border-bottom: 1px solid var(--hh-border);
+  padding: 20px 0;
+}
+
+.quickForm {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--hh-ink-muted);
+}
+
+.control {
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: var(--hh-radius-xs);
+  border: 1px solid var(--hh-border-strong);
+  background: var(--hh-sky-50);
+  color: var(--hh-ink);
+  width: 100%;
+}
+
+.control:focus {
+  outline: 2px solid var(--hh-sky-600);
+  outline-offset: 0;
+  background: #ffffff;
+}
+
+.metricsStrip {
+  background: var(--hh-grad-sky-band);
+  border-bottom: 1px solid var(--hh-border);
+  padding: 28px 0;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.metricCard {
+  border-left: 2px solid var(--hh-sky-600);
+  padding-left: 16px;
+}
+
+.metricVal {
+  font-family: var(--hh-font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  font-weight: 700;
+  color: var(--hh-ink);
+  line-height: 1.1;
+}
+
+.metricLbl {
+  font-size: 0.84rem;
+  color: var(--hh-ink-soft);
+  margin-top: 4px;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  font-weight: 700;
+  color: var(--hh-ink);
+  margin-top: 8px;
+}
+
+.sectionSub {
+  margin: 8px 0 0;
+  font-size: 0.98rem;
+  color: var(--hh-ink-muted);
+  max-width: 58ch;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.ctaBand {
+  background: var(--hh-grad-dark-band);
+  color: #ffffff;
+  border-top: 1px solid rgba(186, 230, 253, 0.25);
+  padding: clamp(3rem, 6vw, 4.75rem) 0;
+}
+
+.ctaInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.ctaTitle {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+.ctaText {
+  margin: 10px 0 0;
+  color: #bae6fd;
+  font-size: 1rem;
+  max-width: 54ch;
+}
+
+.ctaBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 1024px) {
+  .quickForm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ctaInner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .quickForm {
+    grid-template-columns: 1fr;
+  }
+
+  .metricsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}

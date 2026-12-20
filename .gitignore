@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+*.log
+# Separate cloned reference repo (kept locally, not a submodule)
+features-ui/
